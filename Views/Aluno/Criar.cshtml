@@ -1,0 +1,30 @@
+@model Atv_27_08.Models.Aluno
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>title</title>
+</head>
+<body>
+<div>
+    <h2>Cadastrar Novo Aluno</h2>
+
+    <form asp-action="Criar" method="post">
+        <div>
+            <label>Nome:</label>
+            <input asp-for="Nome" />
+        </div>
+        <div>
+            <label>Matrícula:</label>
+            <input asp-for="Matricula" />
+        </div>
+        <button type="submit">Cadastrar</button>
+    </form>
+</div>
+</body>
+</html>
